@@ -42,9 +42,9 @@ You can use this description:
 
 > Folklore is a field guide to interfaces: describe a UI detail, learn its name, try a working specimen, and explore its anatomy. It also includes a task-aware design-review planner and offline Codex skills.
 
-**Live site:** https://parthawe.github.io/folklore-ui/  
-**Code:** https://github.com/Parthawe/folklore-ui  
-**Community:** https://github.com/Parthawe/folklore-community
+- **Live site:** https://parthawe.github.io/folklore-ui/
+- **Code:** https://github.com/Parthawe/folklore-ui
+- **Community:** https://github.com/Parthawe/folklore-community
 
 ## Community and ownership
 
