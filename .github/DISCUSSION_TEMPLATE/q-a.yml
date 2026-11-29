@@ -1,0 +1,31 @@
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to understand?
+      placeholder: Describe it in your own words. You do not need to know the pattern’s name.
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Who is using it, and what are they trying to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Web
+        - macOS
+        - iOS or iPadOS
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Example, screenshot, or what you have tried
+      description: Optional. Share only material you have permission to publish.

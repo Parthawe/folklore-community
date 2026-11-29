@@ -1,0 +1,19 @@
+title: "[Show and tell] "
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: What did you build?
+      description: Add a link or image you have permission to share. Label prototypes and sample data.
+    validations:
+      required: true
+  - type: textarea
+    id: pattern
+    attributes:
+      label: Which pattern, example, or skill helped?
+    validations:
+      required: true
+  - type: textarea
+    id: learning
+    attributes:
+      label: What did you learn, or where would you like feedback?

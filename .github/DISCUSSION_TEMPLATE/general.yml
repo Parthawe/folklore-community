@@ -1,0 +1,13 @@
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: What would you like to discuss?
+      description: Share a design question, reference, or experience with Folklore.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context or example
+      description: Explain the task and what the example helps us understand.
